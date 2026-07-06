@@ -4,8 +4,8 @@ name: Hacker News Digest
 description: Generate the daily Hacker News tech digest for GitHub Pages.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "13 6 * * *"
+  #schedule:
+  #  - cron: "13 6 * * *"
 permissions:
   contents: read
 strict: true
