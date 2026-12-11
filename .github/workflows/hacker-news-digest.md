@@ -100,7 +100,9 @@ One concise paragraph explaining the news and the HN discussion angle.
 *Generated from [Hacker News](https://news.ycombinator.com) top stories and discussions.*
 ```
 
-Per-digest item counts: 3 to 4 Top Stories, 1 to 3 Projects & Tools (usually 2), 1 to 2 Worth Reading items, and 0 to 2 Community Pulse items. Community Pulse appears on only about half of the days: include it only when one or two genuine discussion threads stand out, and omit the whole section otherwise rather than inventing a theme. **The whole digest must stay under 400 words.** Count them before finishing; if over, drop the weakest items. Fewer stories told well beats more stories told poorly. Keep the tone compact and editorial.
+Per-digest item counts: 4 Top Stories (3 only when a fourth qualifying story does not exist), 2 to 3 Projects & Tools, 2 Worth Reading items, and 0 to 2 Community Pulse items. Community Pulse appears on only about half of the days: include it only when one or two genuine discussion threads stand out, and omit the whole section otherwise rather than inventing a theme. **The whole digest runs 450 to 500 words.** Count them before finishing; if over, tighten wording before dropping items, and if under, add specifics or an item rather than padding. Keep the tone compact and editorial.
+
+**Be specific.** Every item must carry at least one concrete detail from the source or thread: a name, figure, version, tool, mechanism, or affected product. Prefer "injects a hidden block telling agents to use the `glab` CLI" over "added hidden instructions for agents". Never trade a concrete detail for a generic phrase to save words.
 
 ## Writing Style
 
@@ -113,9 +115,9 @@ Write in the established voice of this digest. The rules below describe it; the 
 - **Name the collective tenor with a precise, reason-bearing word** (skeptical, impressed, outraged, unconvinced, frustrated) rather than a vague "people reacted", and back it with the reason. When one short comment captures the mood, you may quote it briefly, or name a notable person who appeared in the thread.
 - **Do not invent consensus.** If the reaction is fragmented, present it as a debate or a set of open questions, never as a fabricated unanimous verdict.
 - **Attribute opinions to the crowd**, do not editorialize in your own voice.
-- **Length:** Top Stories are one tight paragraph of 40 to 60 words (2 to 3 sentences). No filler. Break any sentence longer than 30 words.
-- **Minor sections are pure curation.** Projects & Tools and Worth Reading items are a single sentence or noun-phrase fragment of at most 30 words (vary the openings freely). They must NOT mention Hacker News, the thread, commenters, or community reaction at all.
-- **Community Pulse** is the one bulleted section where the social split or memorable argument is the point; summarize the debate, not just the topic, in a single sentence of at most 30 words.
+- **Length:** Top Stories are one tight paragraph of 55 to 75 words (3 sentences). No filler. Break any sentence longer than 30 words.
+- **Minor sections are pure curation.** Projects & Tools and Worth Reading items are one or two short sentences, or a noun-phrase fragment, of 20 to 35 words (vary the openings freely). They must NOT mention Hacker News, the thread, commenters, or community reaction at all.
+- **Community Pulse** is the one bulleted section where the social split or memorable argument is the point; summarize the debate, not just the topic, in one or two sentences of at most 35 words.
 - **No em dashes.** Never output the em dash character (U+2014, the long dash) anywhere in the digest, including summaries, headings, and copied titles. Use commas, colons, parentheses, semicolons, or separate sentences instead. Plain hyphens, numeric ranges like "40 to 70", and the required `--` bullet separator (`- **[Title](url)** -- summary`) are allowed and must be kept. Before finalizing, scan the whole digest and replace every em dash; there must be zero em dash characters in the output.
 - Editorial, technically literate, lightly sardonic when earned; never a joke per line.
 
