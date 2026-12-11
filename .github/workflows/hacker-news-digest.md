@@ -48,9 +48,11 @@ Gather candidate stories from:
 - `https://hn.algolia.com/api/v1/search?tags=show_hn&hitsPerPage=30`
 - relevant `https://news.ycombinator.com/item?id=<id>` discussion pages when needed
 
+Before selecting stories, read the two most recent existing digests (the two latest dates in `digests/manifest.json` before the digest date) and collect every `news.ycombinator.com/item?id=...` ID they contain. Exclude every one of those IDs from the new digest, even if the story is still on the front page.
+
 Editorial scope: "HN technical-interest", not narrow academic computer science. Prioritize AI/ML, software engineering, developer tools, programming languages, security, privacy, infrastructure, databases, operating systems, hardware, semiconductors, technical business shifts, and applied science when the HN discussion has a concrete computing, engineering, or research-method angle. Skip pure obituaries, generic politics, finance, culture, celebrity, and human-interest stories unless there is a direct technical angle in the story or HN discussion.
 
-Do not invent stories, IDs, titles, repository links, source links, quotes, or metrics. Every `news.ycombinator.com/item?id=...` link and title must be copied from a fetched Algolia or Hacker News result. Prefer stories whose HN item page was fetched when the selection is ambiguous. If there are not enough qualifying stories, write fewer items or use `noop`.
+Do not invent stories, IDs, titles, repository links, source links, quotes, or metrics. Every `news.ycombinator.com/item?id=...` link and title must be copied from a fetched Algolia or Hacker News result. The only exception: in Projects & Tools, the link text may be shortened to the project or product name exactly as it appears in that title (for example `Olo` for `Olo – A whole desktop for Linux, in the spirit of BeOS`). Prefer stories whose HN item page was fetched when the selection is ambiguous. If there are not enough qualifying stories, write fewer items or use `noop`.
 
 ## Section Definitions
 
@@ -98,7 +100,7 @@ One concise paragraph explaining the news and the HN discussion angle.
 *Generated from [Hacker News](https://news.ycombinator.com) top stories and discussions.*
 ```
 
-Per-digest item counts, matching the observed distribution of the corpus: 3 to 5 Top Stories (usually 3 to 4), 1 to 4 Projects & Tools (usually 2), 1 to 3 Worth Reading items (usually 2), and 0 to 2 Community Pulse items. Community Pulse appears on only about half of the days: include it only when one or two genuine discussion threads stand out, and omit the whole section otherwise rather than inventing a theme. A whole digest runs roughly 340 to 610 words. Keep the tone compact, editorial, and consistent with the existing files in `digests/`.
+Per-digest item counts: 3 to 4 Top Stories, 1 to 3 Projects & Tools (usually 2), 1 to 2 Worth Reading items, and 0 to 2 Community Pulse items. Community Pulse appears on only about half of the days: include it only when one or two genuine discussion threads stand out, and omit the whole section otherwise rather than inventing a theme. **The whole digest must stay under 400 words.** Count them before finishing; if over, drop the weakest items. Fewer stories told well beats more stories told poorly. Keep the tone compact and editorial.
 
 ## Writing Style
 
@@ -111,9 +113,9 @@ Write in the established voice of this digest. The rules below describe it; the 
 - **Name the collective tenor with a precise, reason-bearing word** (skeptical, impressed, outraged, unconvinced, frustrated) rather than a vague "people reacted", and back it with the reason. When one short comment captures the mood, you may quote it briefly, or name a notable person who appeared in the thread.
 - **Do not invent consensus.** If the reaction is fragmented, present it as a debate or a set of open questions, never as a fabricated unanimous verdict.
 - **Attribute opinions to the crowd**, do not editorialize in your own voice.
-- **Length:** Top Stories are one tight paragraph of roughly 40 to 70 words (2 to 4 sentences). No filler.
-- **Minor sections are pure curation.** Projects & Tools and Worth Reading items are single noun-phrase fragments of roughly 25 to 45 words (vary the openings freely). They must NOT mention Hacker News, the thread, commenters, or community reaction at all.
-- **Community Pulse** is the one bulleted section where the social split or memorable argument is the point; summarize the debate, not just the topic.
+- **Length:** Top Stories are one tight paragraph of 40 to 60 words (2 to 3 sentences). No filler. Break any sentence longer than 30 words.
+- **Minor sections are pure curation.** Projects & Tools and Worth Reading items are a single sentence or noun-phrase fragment of at most 30 words (vary the openings freely). They must NOT mention Hacker News, the thread, commenters, or community reaction at all.
+- **Community Pulse** is the one bulleted section where the social split or memorable argument is the point; summarize the debate, not just the topic, in a single sentence of at most 30 words.
 - **No em dashes.** Never output the em dash character (U+2014, the long dash) anywhere in the digest, including summaries, headings, and copied titles. Use commas, colons, parentheses, semicolons, or separate sentences instead. Plain hyphens, numeric ranges like "40 to 70", and the required `--` bullet separator (`- **[Title](url)** -- summary`) are allowed and must be kept. Before finalizing, scan the whole digest and replace every em dash; there must be zero em dash characters in the output.
 - Editorial, technically literate, lightly sardonic when earned; never a joke per line.
 
