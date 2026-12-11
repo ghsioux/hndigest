@@ -25,7 +25,7 @@ Each digest is Markdown with a stable shape (sections are optional and counts va
 ```
 # Hacker News Digest -- YYYY-MM-DD
 ---
-## Top Stories          (3–4 items: ### [Title](hn-link) + 1 short summary paragraph)
+## Top Stories          (4 items: ### [Title](hn-link) + 1 short summary paragraph)
 ## Projects & Tools     (bulleted: **[Name](hn-link)** -- one-liner, optional (repo) link)
 ## Worth Reading        (bulleted links + one-liners)
 ## Community Pulse       (optional: Ask HN / discussion highlights)
